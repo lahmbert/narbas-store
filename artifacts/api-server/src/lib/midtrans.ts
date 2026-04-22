@@ -1,4 +1,3 @@
-// @ts-expect-error - midtrans-client doesn't have type definitions
 import midtransClient from "midtrans-client";
 
 // Use server key prefix to auto-detect environment.

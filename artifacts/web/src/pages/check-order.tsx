@@ -16,7 +16,6 @@ export default function CheckOrder() {
 
   const { data: order, isLoading, isError, error } = useCheckOrderByReference(searchQuery, {
     query: { 
-      queryKey: ['checkOrderByReference', searchQuery],
       enabled: !!searchQuery,
       retry: false
     }

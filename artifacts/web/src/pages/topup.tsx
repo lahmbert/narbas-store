@@ -34,10 +34,7 @@ export default function TopUp() {
   const product = products?.find(p => p.gameCode === gameCode);
 
   const { data: denominations, isLoading: isDenomLoading } = useGetDenominations(gameCode || "", {
-    query: { 
-      queryKey: ['denominations', gameCode],
-      enabled: !!gameCode 
-    }
+    query: { enabled: !!gameCode }
   });
 
   const createOrder = useCreateOrder();
@@ -83,10 +80,10 @@ export default function TopUp() {
       onSuccess: (res) => {
         setLocation(`/order/${res.order.orderId}`);
       },
-      onError: (err: any) => {
+      onError: (err) => {
         toast({
           title: "Terjadi kesalahan",
-          description: err?.message || "Gagal membuat pesanan. Silakan coba lagi.",
+          description: err.error || "Gagal membuat pesanan. Silakan coba lagi.",
           variant: "destructive",
         });
       }

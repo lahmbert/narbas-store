@@ -24,10 +24,7 @@ export default function Order() {
   const queryClient = useQueryClient();
 
   const { data: order, isLoading, refetch } = useGetOrder(orderId || "", {
-    query: { 
-      queryKey: ['order', orderId],
-      enabled: !!orderId 
-    }
+    query: { enabled: !!orderId }
   });
 
   const handlePayment = () => {
