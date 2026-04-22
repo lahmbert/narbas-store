@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "o9Fdg51wenw1h9XZLsvJM"
+uri = "file://topup-zone.tar.gz"
+type = "unspecified"
+title = "topup-zone.tar.gz — Project Files (Upload ke GitHub)"
